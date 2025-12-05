@@ -1,0 +1,21 @@
+{
+  "manifest_version": 2,
+  "name": "Hello WASM Extension",
+  "version": "1.0",
+  "description": "A Firefox extension that runs Rust WebAssembly code",
+
+  "browser_action": {
+    "default_icon": {
+      "48": "icon.png"
+    },
+    "default_title": "Hello WASM",
+    "default_popup": "popup.html"
+  },
+
+  "permissions": [],
+
+  "web_accessible_resources": [
+    "pkg/*.wasm",
+    "pkg/*.js"
+  ]
+}
